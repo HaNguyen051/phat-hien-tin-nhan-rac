@@ -1,0 +1,4 @@
+﻿Tập,Số tin nhắn,Ham,Spam,Tỉ lệ spam (%)
+train,3619,3162,457,12.6
+validation,776,678,98,12.6
+test,776,678,98,12.6

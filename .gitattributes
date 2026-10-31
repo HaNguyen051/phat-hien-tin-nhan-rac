@@ -1,0 +1,2 @@
+# Giữ nguyên dữ liệu đúng từng byte, không để Git đổi ký tự xuống dòng (LF <-> CRLF)
+data/** -text

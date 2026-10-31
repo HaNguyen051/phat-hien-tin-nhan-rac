@@ -1,0 +1,5 @@
+﻿Mô hình,Accuracy,Precision (spam),Recall (spam),F1 (spam),PR-AUC,TP,FN,FP,TN,Thời gian huấn luyện (s),Thời gian dự đoán (ms/tin)
+Naive Bayes,0.9897,0.9787,0.9388,0.9583,0.9795,92,6,2,676,0.2,0.0364
+SVM (LinearSVC),0.991,0.9892,0.9388,0.9634,0.9899,92,6,1,677,0.3,0.0381
+LSTM,0.9807,0.9192,0.9286,0.9239,0.9524,91,7,8,670,25.13,0.0861
+Transformer (DistilBERT),0.9923,0.9894,0.949,0.9688,0.9884,93,5,1,677,572.43,16.2993

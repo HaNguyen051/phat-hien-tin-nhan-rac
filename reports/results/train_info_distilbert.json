@@ -1,0 +1,22 @@
+{
+  "model": "Transformer (DistilBERT)",
+  "config": {
+    "checkpoint": "distilbert-base-uncased",
+    "max_length": 64,
+    "batch_size": 16,
+    "lr": 3e-05,
+    "epochs": 3,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1
+  },
+  "num_params": 66955010,
+  "token_coverage_pct": 98.5631389886709,
+  "best_epoch": 3,
+  "val_metrics": {
+    "accuracy": 0.9922680412371134,
+    "precision": 0.9893617021276596,
+    "recall": 0.9489795918367347,
+    "f1": 0.96875
+  },
+  "train_time_sec": 572.4337305000518
+}

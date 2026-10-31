@@ -1,0 +1,18 @@
+# Môi trường ảo Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Mô hình DistilBERT nặng ~260MB, vượt giới hạn 100MB/file của GitHub
+# -> mỗi người tự huấn luyện lại bằng: python -m src.transformer_model
+models/distilbert/
+models/distilbert_checkpoints/
+
+# File tạm của Gradio, Word, IDE
+.gradio/
+~$*.docx
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
