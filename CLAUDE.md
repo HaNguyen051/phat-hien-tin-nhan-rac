@@ -5,6 +5,7 @@
 ## 1. Bối cảnh
 
 - Bài tập lớn môn **Trí tuệ nhân tạo**, ĐH Công nghiệp Hà Nội. Nhóm 3 sinh viên, **cả 3 mới học ML/NLP**.
+- Repo: https://github.com/HaNguyen051/phat-hien-tin-nhan-rac (private, nhánh `main`).
 - **Hạn nộp: khoảng 21/11/2026** (ngày 31/10/2026 user báo còn 3 tuần). Nộp **GitHub + báo cáo .docx**.
 - Mẫu báo cáo: [docs/NhomXX - Phat hien tin nhan rac.docx](docs/NhomXX%20-%20Phat%20hien%20tin%20nhan%20rac.docx).
   Mẫu đã chốt toàn bộ hướng làm, mọi quyết định bên dưới đều bám theo mẫu.
@@ -126,7 +127,7 @@ PyTorch 2.15.0 (CPU), Transformers 5.22.1, Datasets 5.1.0, Gradio 6.31.0. Không
 - [x] Dựng cấu trúc, tải dữ liệu, cài môi trường
 - [x] Code + chạy đủ 4 mô hình, evaluate, app demo
 - [x] README.md, requirements.txt, .gitignore
-- [ ] Tạo repo GitHub và push (user tự tạo repo hoặc đưa URL)
+- [x] Push GitHub (31/10/2026): https://github.com/HaNguyen051/phat-hien-tin-nhan-rac (private, nhánh `main`)
 - [ ] Vẽ Hình 1.1, 2.4, 2.5; chụp Hình 2.12 (app)
 - [ ] Viết báo cáo: Lời mở đầu, Chương 1 (lý thuyết + công thức), Chương 2 (điền số liệu, nhận xét), Kết luận, Phụ lục
 - [ ] Điền thông tin nhóm (tên, MSV, lớp, GVHD). User chưa cung cấp, hỏi khi làm báo cáo
