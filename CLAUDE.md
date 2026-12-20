@@ -128,7 +128,14 @@ PyTorch 2.15.0 (CPU), Transformers 5.22.1, Datasets 5.1.0, Gradio 6.31.0. Không
 - [x] Code + chạy đủ 4 mô hình, evaluate, app demo
 - [x] README.md, requirements.txt, .gitignore
 - [x] Push GitHub (31/10/2026): https://github.com/HaNguyen051/phat-hien-tin-nhan-rac (private, nhánh `main`)
-- [ ] Vẽ Hình 1.1, 2.4, 2.5; chụp Hình 2.12 (app)
-- [ ] Viết báo cáo: Lời mở đầu, Chương 1 (lý thuyết + công thức), Chương 2 (điền số liệu, nhận xét), Kết luận, Phụ lục
-- [ ] Điền thông tin nhóm (tên, MSV, lớp, GVHD). User chưa cung cấp, hỏi khi làm báo cáo
-- [ ] Chuẩn bị câu hỏi vấn đáp cho từng thành viên
+- [x] Đủ hình 1.1–2.14 trong báo cáo
+- [x] Viết xong báo cáo (11/12/2026, 45 trang): [docs/NhomXX - Phat hien tin nhan rac.docx](docs/NhomXX%20-%20Phat%20hien%20tin%20nhan%20rac.docx).
+  Đã qua 1 vòng kiểm tra số liệu/lý thuyết và đạo văn (tìm web, không phải Turnitin). Chưa commit.
+  File này giờ là báo cáo thật của nhóm, không còn là mẫu trống. Bản trước khi Claude sửa: `docs/backup-bao-cao-truoc-khi-sua.docx` (không commit)
+- [ ] Điền MSV, mã lớp, số nhóm, GVHD ở 2 trang bìa. Đã có tên: Nguyễn Văn Hà, Nguyễn Thu Huyền, Lâm Thị Yến Nhi
+- [x] Tài liệu học cho cả nhóm kèm câu hỏi vấn đáp: [docs/giai-thich-du-an.html](docs/giai-thich-du-an.html) (30/11/2026, chưa commit)
+
+Phân công đề xuất cho nhóm:
+- **Hà** (user, nhóm trưởng): code, LSTM, DistilBERT, demo.
+- **Huyền**: dữ liệu, tiền xử lý, Naive Bayes.
+- **Nhi**: TF-IDF, SVM, độ đo, so sánh.

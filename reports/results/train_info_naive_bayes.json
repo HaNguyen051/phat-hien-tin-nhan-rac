@@ -12,6 +12,6 @@
     "f1": 0.9263157894736842
   },
   "tfidf_vocab_size": 37510,
-  "train_time_sec": 0.20415544509887695,
-  "grid_search_time_sec": 6.184948000009172
+  "train_time_sec": 0.17137622833251953,
+  "grid_search_time_sec": 4.592752000084147
 }
